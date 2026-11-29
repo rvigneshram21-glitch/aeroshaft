@@ -26,6 +26,71 @@ It is an **independent monitoring and advisory device**: it never drives brakes,
 - **Built-in web dashboard** (8 tabs, live charts, FFT spectrogram) served by the device over its own Wi-Fi, plus a TFT touch display, BLE terminal and an offline AI assistant.
 - **Reproducible ML pipeline:** Python scripts compare 5–7 models (logistic regression, decision tree, random forest, k-NN, SVM, MLP), write evaluation reports and export the chosen model as a C header.
 
+## System architecture
+
+```mermaid
+flowchart LR
+    subgraph Sensors
+        MIC[KY-038 microphone]
+        IMU[MPU6050 vibration]
+        CUR[ACS712 motor current]
+        TMP[DS18B20 / DHT22 / BMP280]
+    end
+    subgraph ESP32-S3 firmware
+        ADC[ADC DMA 8 kHz]
+        DSP[FFT, band energies, impact rejection]
+        PHY[Physics models and LifeTrace]
+        SND[Sound classifier MLP 22-32-6]
+        FLT[Fault classifier MLP 16-24-8]
+        ALR[Voting, corroboration, forecasts, alerts]
+    end
+    subgraph Outputs
+        WEB[Web dashboard over Wi-Fi]
+        TFT[TFT touch display]
+        BLE[BLE terminal]
+        LOG[Fault history in flash]
+    end
+    MIC --> ADC
+    CUR --> ADC
+    ADC --> DSP
+    IMU --> DSP
+    TMP --> PHY
+    DSP --> SND
+    DSP --> FLT
+    PHY --> FLT
+    SND --> ALR
+    FLT --> ALR
+    ALR --> WEB
+    ALR --> TFT
+    ALR --> BLE
+    ALR --> LOG
+```
+
+## How it works
+
+Each second, the firmware computes a 256-point FFT of the microphone signal and scores the energy in bands where known faults show up (drive hum, gear mesh, squeal, grinding, bearing resonance):
+
+![FFT spectrum with fault frequency bands](matlab_sound_demo/figures/3_fft_spectra.png)
+
+The sound classifier then decides what kind of sound it is. Music, speech, claps and background noise are recognised and ignored; only a mechanical sound that wins 4 of 6 seconds is passed on, and an alert also needs vibration or motor-current evidence:
+
+![Sound classification timeline](matlab_sound_demo/figures/6_classification_timeline.png)
+
+*Figures from the MATLAB model of the firmware pipeline in [`matlab_sound_demo/`](matlab_sound_demo).*
+
+## Quick start
+
+1. Install [PlatformIO](https://platformio.org/) (VS Code extension or CLI).
+2. Wire the sensors as in [Hardware wiring](#1-hardware-wiring).
+3. Build, flash and open the serial console:
+   ```bash
+   pio run -t upload
+   pio device monitor      # 115200 baud, type 'help'
+   ```
+4. Join the device's Wi-Fi access point and open `http://192.168.4.1` for the dashboard.
+
+For the first ~60 s the models learn what "normal" looks like, so keep the machine healthy during that time.
+
 ## Results so far
 
 | Model | Deployed size | Held-out result |
@@ -60,40 +125,7 @@ Honest limits: the six mechanical-fault classes are trained on physics-based **s
 
 # Technical guide
 
-## Version history
-
-v3.3 stops false sound alarms. The details are in **[docs/SOUND_CLASSIFIER.md](docs/SOUND_CLASSIFIER.md)**:
-
-- **On-device sound classifier** (22 features, MLP 22-32-6): normal elevator, mechanical, music, speech, environment, impact, plus UNCERTAIN below 55 % confidence.
-- **Only a confirmed mechanical sound can feed fault detection.** It must win 4 of 6 seconds, with hysteresis. A fault alert also needs vibration or motor-current evidence and has a 60 s cooldown. Music, speech, claps and taps are shown and ignored.
-- **Trained on real recordings** (ESC-50, recorded music, synthesized speech) plus synthetic mechanical faults. Results are in `reports/sound_model_evaluation.md`: mechanical precision 92.8 % and recall 92.0 % on held-out data; 1 of 552 non-mechanical recordings briefly confirmed.
-- **Dashboard Acoustics tab:** category, confidence, dominant frequency, intensity and false-positive statistics. New self-tests for music, speech, clapping, environment and bearing.
-
-v3.2 adds predictive maintenance. The details are in **[docs/PREDICTIVE_MAINTENANCE.md](docs/PREDICTIVE_MAINTENANCE.md)**:
-
-- **Model selection:** 7 algorithms compared, with precision/recall/F1, confusion matrices and session-level held-out real data. Results are in `reports/model_evaluation.md`.
-- **Time-to-limit forecasts:** a "PREDICTED … LIMIT" alert is raised before a limit is crossed.
-- **Motor tests kept apart from real faults:** an operating context with per-speed baselines, a settling period, and `[TEST]` tagging.
-- **Persistent fault and maintenance history** in flash, with real timestamps.
-- **Dashboard Maintenance tab:** live monitoring, predictive status, active alerts, history and recommendations, with automatic pop-up notifications.
-- **ACS712-20A** current-sensor calibration (100 mV/A).
-
-v3.1 adds:
-
-- A new web dashboard with 8 tabs, live charts, an FFT spectrogram, an AI timeline and an alert history.
-- An offline AI assistant (chatbot) in the page that answers from live data and can run safe device commands.
-- The AI model retrained with 660 samples recorded on the bench.
-- New endpoints `/info` and `/cmd`.
-
-v3.0 added:
-
-- FFT acoustic analysis on the KY-038, with tap and impact rejection.
-- DS18B20, current sensor and BMP280 support.
-- Physics models (PAE-AD) and run fingerprinting (LifeTrace).
-- An on-device neural-network fault classifier with multi-sensor confirmation.
-- Detailed text alerts.
-
-Everything that worked in v2.1 is kept: the TFT pages 1-8, touch, BOOT button, Wi-Fi dashboard, `/api`, `/csv`, BLE terminal, demo scenarios and the CM-SSD cross-check.
+Release notes for every version are in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
