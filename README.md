@@ -518,3 +518,10 @@ web/chat_engine.js      offline assistant engine (inlined into the page by the e
 web/embed_dashboard.py  builds include/dashboard_html.h from the two files above
 data/                   recorded feature CSVs
 ```
+
+## Author
+
+**R. Vignesh** · B.E. Electronics & Communication Engineering, KPR Institute of Engineering and Technology
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vignesh_R-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vignesh-r-a13139327)
+[![GitHub](https://img.shields.io/badge/GitHub-rvigneshram21--glitch-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rvigneshram21-glitch)
