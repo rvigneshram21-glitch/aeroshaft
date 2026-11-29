@@ -1,0 +1,58 @@
+﻿
+	Prerelease License -- for engineering feedback and testing
+	purposes only. Not for sale.
+
+Deployed sound model: trained 2026-11-03 on 20273 windows (ESC-50 + TTS speech + ringtones + procedural), held-out macro-F1 84.3%, MECH P 93% R 92%, 22-32-6 MLP
+
+Generating test signals in C:\Users\HP\Documents\PlatformIO\Projects\KONE AEROSHAFT\matlab_sound_demo\test_signals ...
+Filtering summary (scenario mixed, 66 s):
+  A2 despike     : 981 single-sample glitches removed
+  A4 impacts     : 216 of 2062 frames rejected (clipped 0, onset 98, energy jump 41, ring-down 77)
+  A5 noise floor : background estimated from 753 quiet STFT frames
+  A5 removed     : 0.2 dB of the signal energy was background noise
+
+Dominant frequency components (prominence >= 6 dB):
+  original: 94 Hz, 188 Hz, 3062 Hz
+  filtered: 94 Hz, 3062 Hz
+
+Envelope analysis (52-62 s): strongest repetition rate 118.0 Hz
+
+Classification per segment (stable class, majority after the 4-of-6 vote):
+      0-6   s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  ( 67 % of windows)  mech confirmed 0 s
+      6-14  s  MUSIC            -> MUSIC            ( 62 % of windows)  mech confirmed 0 s
+     14-17  s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  ( 67 % of windows)  mech confirmed 0 s
+     17-25  s  SPEECH           -> SPEECH           ( 50 % of windows)  mech confirmed 0 s
+     25-28  s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  (100 % of windows)  mech confirmed 0 s
+     28-34  s  IMPACT           -> UNCERTAIN        ( 50 % of windows)  mech confirmed 0 s
+     34-37  s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  (100 % of windows)  mech confirmed 0 s
+     37-45  s  ENVIRONMENT      -> ENVIRONMENT      ( 62 % of windows)  mech confirmed 0 s
+     45-48  s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  ( 67 % of windows)  mech confirmed 0 s
+     48-62  s  MECHANICAL       -> MECHANICAL       ( 64 % of windows)  mech confirmed 9 s
+     62-66  s  NORMAL ELEVATOR  -> NORMAL ELEVATOR  ( 50 % of windows)  mech confirmed 4 s
+
+Test library (stable class after the vote, MECH confirmed seconds):
+  normal_elevator  truth NORMAL ELEVATOR  -> NORMAL ELEVATOR  (100 %), mech confirmed  0 s, raw MECH windows   0 %
+  music            truth MUSIC            -> MUSIC            (100 %), mech confirmed  0 s, raw MECH windows   0 %
+  speech           truth SPEECH           -> SPEECH           ( 50 %), mech confirmed  0 s, raw MECH windows   0 %
+  environment      truth ENVIRONMENT      -> ENVIRONMENT      (100 %), mech confirmed  0 s, raw MECH windows   0 %
+  clapping         truth IMPACT           -> IMPACT           ( 50 %), mech confirmed  0 s, raw MECH windows   0 %
+  mech_bearing     truth MECHANICAL       -> MECHANICAL       (100 %), mech confirmed  7 s, raw MECH windows  92 %
+  mech_grinding    truth MECHANICAL       -> MECHANICAL       (100 %), mech confirmed  9 s, raw MECH windows 100 %
+  mech_rattle      truth MECHANICAL       -> MECHANICAL       (100 %), mech confirmed  9 s, raw MECH windows  92 %
+  mech_gear        truth MECHANICAL       -> MECHANICAL       (100 %), mech confirmed  8 s, raw MECH windows  92 %
+  mech_squeal      truth MECHANICAL       -> MECHANICAL       (100 %), mech confirmed  8 s, raw MECH windows  92 %
+
+How the sound types are told apart (features the MLP uses):
+  MECHANICAL  steady or rotation-locked: periodic impacts (regular onset intervals), energy in
+              1-4 kHz resonances, harmonic/sideband structure; persists for many seconds.
+  MUSIC       strong harmonic series that changes every beat: high harmonic ratio + high
+              spectral flux, moving dominant frequency, rhythmic but varying.
+  SPEECH      syllable rhythm (3-6 Hz level changes), pitch 100-250 Hz with formants,
+              large level standard deviation, pauses.
+  ENVIRONMENT noise-like: high spectral flatness, little tonality, slow swells.
+  IMPACT      claps/knocks/taps: onsets with irregular spacing, high crest factor, few clean
+              frames (most are rejected by A4).
+Filtering (A1-A6) only makes these features more reliable. The decision is made by the
+classifier, then the vote, then (on the device) the vibration/current cross-check.
+
+Figures: C:\Users\HP\Documents\PlatformIO\Projects\KONE AEROSHAFT\matlab_sound_demo\figures

@@ -1,0 +1,11 @@
+signal,truth,stable_class,share_pct,mech_confirmed_s,raw_mech_pct
+normal_elevator,NORMAL ELEVATOR,NORMAL ELEVATOR,100,0,0
+music,MUSIC,MUSIC,100,0,0
+speech,SPEECH,SPEECH,50,0,0
+environment,ENVIRONMENT,ENVIRONMENT,100,0,0
+clapping,IMPACT,IMPACT,50,0,0
+mech_bearing,MECHANICAL,MECHANICAL,100,7,92
+mech_grinding,MECHANICAL,MECHANICAL,100,9,100
+mech_rattle,MECHANICAL,MECHANICAL,100,9,92
+mech_gear,MECHANICAL,MECHANICAL,100,8,92
+mech_squeal,MECHANICAL,MECHANICAL,100,8,92

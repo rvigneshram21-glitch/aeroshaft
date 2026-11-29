@@ -1,0 +1,3022 @@
+{
+ "Logistic regression": {
+  "size": "136 weights",
+  "deployable": true,
+  "fit_s": 0.19,
+  "synthetic_test": {
+   "accuracy": 0.97875,
+   "macro_precision": 0.9789520565423819,
+   "macro_recall": 0.97875,
+   "macro_f1": 0.9788344875058943,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.9137254901960784,
+     "recall": 0.932,
+     "f1": 0.9227722772277228,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9899193548387096,
+     "recall": 0.982,
+     "f1": 0.9859437751004017,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9920318725099602,
+     "recall": 0.996,
+     "f1": 0.9940119760479041,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.994,
+     "recall": 0.994,
+     "f1": 0.994,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9879518072289156,
+     "recall": 0.984,
+     "f1": 0.9859719438877755,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9979879275653923,
+     "recall": 0.992,
+     "f1": 0.9949849548645938,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 1.0,
+     "recall": 0.994,
+     "f1": 0.9969909729187563,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.956,
+     "recall": 0.956,
+     "f1": 0.956,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     466,
+     5,
+     4,
+     0,
+     3,
+     0,
+     0,
+     22
+    ],
+    [
+     9,
+     491,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     498,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     497,
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     2,
+     492,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     1,
+     1,
+     496,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     497,
+     0
+    ],
+    [
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     478
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.799,
+   "macro_precision": 0.8878674414061296,
+   "macro_recall": 0.7989999999999999,
+   "macro_f1": 0.8227294387725581,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.3975481611208406,
+     "recall": 0.908,
+     "f1": 0.5529841656516443,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9733656174334141,
+     "recall": 0.804,
+     "f1": 0.8806133625410734,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9706601466992665,
+     "recall": 0.794,
+     "f1": 0.8734873487348734,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.970873786407767,
+     "recall": 0.8,
+     "f1": 0.8771929824561403,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9373368146214099,
+     "recall": 0.718,
+     "f1": 0.8131370328425821,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.975609756097561,
+     "recall": 0.88,
+     "f1": 0.92534174553102,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9951923076923077,
+     "recall": 0.828,
+     "f1": 0.9039301310043668,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.8823529411764706,
+     "recall": 0.66,
+     "f1": 0.7551487414187643,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     454,
+     4,
+     3,
+     2,
+     6,
+     2,
+     0,
+     29
+    ],
+    [
+     95,
+     402,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     92,
+     2,
+     397,
+     1,
+     1,
+     0,
+     2,
+     5
+    ],
+    [
+     66,
+     2,
+     4,
+     400,
+     15,
+     9,
+     0,
+     4
+    ],
+    [
+     136,
+     0,
+     0,
+     5,
+     359,
+     0,
+     0,
+     0
+    ],
+    [
+     55,
+     0,
+     0,
+     4,
+     1,
+     440,
+     0,
+     0
+    ],
+    [
+     77,
+     1,
+     3,
+     0,
+     0,
+     0,
+     414,
+     5
+    ],
+    [
+     167,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     330
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6887417218543046,
+   "macro_precision": 0.910569105691057,
+   "macro_recall": 0.53,
+   "macro_f1": 0.5074966307277629,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.8211382113821138,
+     "recall": 1.0,
+     "f1": 0.9017857142857143,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 1.0,
+     "recall": 0.06,
+     "f1": 0.11320754716981132,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     101,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     3
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "Gaussian naive Bayes": {
+  "size": "256 params",
+  "deployable": true,
+  "fit_s": 0.01,
+  "synthetic_test": {
+   "accuracy": 0.89875,
+   "macro_precision": 0.9138404722720872,
+   "macro_recall": 0.8987499999999999,
+   "macro_f1": 0.8960748503113097,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.8782894736842105,
+     "recall": 0.534,
+     "f1": 0.664179104477612,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9819277108433735,
+     "recall": 0.978,
+     "f1": 0.9799599198396793,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9938524590163934,
+     "recall": 0.97,
+     "f1": 0.9817813765182186,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.8645276292335116,
+     "recall": 0.97,
+     "f1": 0.9142318567389256,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.6725067385444744,
+     "recall": 0.998,
+     "f1": 0.8035426731078905,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9977827050997783,
+     "recall": 0.9,
+     "f1": 0.9463722397476341,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9861386138613861,
+     "recall": 0.996,
+     "f1": 0.991044776119403,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9356984478935698,
+     "recall": 0.844,
+     "f1": 0.8874868559411146,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     267,
+     8,
+     1,
+     21,
+     172,
+     1,
+     2,
+     28
+    ],
+    [
+     1,
+     489,
+     0,
+     2,
+     8,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     485,
+     7,
+     3,
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     485,
+     15,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     499,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     30,
+     20,
+     450,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     498,
+     0
+    ],
+    [
+     33,
+     1,
+     2,
+     15,
+     24,
+     0,
+     3,
+     422
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.7,
+   "macro_precision": 0.7926116622774606,
+   "macro_recall": 0.7,
+   "macro_f1": 0.7138358745222644,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.4110429447852761,
+     "recall": 0.536,
+     "f1": 0.4652777777777778,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.974293059125964,
+     "recall": 0.758,
+     "f1": 0.8526434195725534,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9904153354632588,
+     "recall": 0.62,
+     "f1": 0.7626076260762608,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.6917293233082706,
+     "recall": 0.736,
+     "f1": 0.7131782945736435,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.4637546468401487,
+     "recall": 0.998,
+     "f1": 0.633248730964467,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9884393063583815,
+     "recall": 0.684,
+     "f1": 0.8085106382978723,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9344262295081968,
+     "recall": 0.798,
+     "f1": 0.86084142394822,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.8867924528301887,
+     "recall": 0.47,
+     "f1": 0.6143790849673203,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     268,
+     8,
+     1,
+     20,
+     169,
+     4,
+     0,
+     30
+    ],
+    [
+     40,
+     379,
+     1,
+     21,
+     53,
+     0,
+     6,
+     0
+    ],
+    [
+     74,
+     0,
+     310,
+     50,
+     48,
+     0,
+     18,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     368,
+     131,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     499,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     60,
+     92,
+     342,
+     0,
+     0
+    ],
+    [
+     92,
+     1,
+     1,
+     1,
+     6,
+     0,
+     399,
+     0
+    ],
+    [
+     171,
+     1,
+     0,
+     11,
+     78,
+     0,
+     4,
+     235
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6622516556291391,
+   "macro_precision": 0.36764705882352944,
+   "macro_recall": 0.49504950495049505,
+   "macro_f1": 0.4219409282700422,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.7352941176470589,
+     "recall": 0.9900990099009901,
+     "f1": 0.8438818565400844,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     100,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     36,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "Decision tree (d=8)": {
+  "size": "<=511 nodes",
+  "deployable": true,
+  "fit_s": 0.28,
+  "synthetic_test": {
+   "accuracy": 0.95475,
+   "macro_precision": 0.9558307535119343,
+   "macro_recall": 0.95475,
+   "macro_f1": 0.9550741555942057,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.8568773234200744,
+     "recall": 0.922,
+     "f1": 0.8882466281310212,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9714285714285714,
+     "recall": 0.952,
+     "f1": 0.9616161616161616,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.956,
+     "recall": 0.956,
+     "f1": 0.956,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9794661190965093,
+     "recall": 0.954,
+     "f1": 0.9665653495440729,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9523809523809523,
+     "recall": 0.96,
+     "f1": 0.9561752988047809,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9840637450199203,
+     "recall": 0.988,
+     "f1": 0.9860279441117764,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9979757085020243,
+     "recall": 0.986,
+     "f1": 0.9919517102615694,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9484536082474226,
+     "recall": 0.92,
+     "f1": 0.934010152284264,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     461,
+     8,
+     3,
+     0,
+     8,
+     2,
+     0,
+     18
+    ],
+    [
+     8,
+     476,
+     9,
+     2,
+     3,
+     1,
+     0,
+     1
+    ],
+    [
+     9,
+     4,
+     478,
+     1,
+     0,
+     2,
+     1,
+     5
+    ],
+    [
+     8,
+     1,
+     0,
+     477,
+     12,
+     2,
+     0,
+     0
+    ],
+    [
+     15,
+     0,
+     0,
+     5,
+     480,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     1,
+     1,
+     494,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     5,
+     0,
+     0,
+     0,
+     493,
+     1
+    ],
+    [
+     32,
+     1,
+     5,
+     1,
+     0,
+     1,
+     0,
+     460
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.73425,
+   "macro_precision": 0.830111916924025,
+   "macro_recall": 0.7342500000000001,
+   "macro_f1": 0.7569009616898221,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.3622950819672131,
+     "recall": 0.884,
+     "f1": 0.513953488372093,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9102244389027432,
+     "recall": 0.73,
+     "f1": 0.8102108768035516,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.8168316831683168,
+     "recall": 0.66,
+     "f1": 0.7300884955752213,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9243421052631579,
+     "recall": 0.562,
+     "f1": 0.6990049751243781,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.8945945945945946,
+     "recall": 0.662,
+     "f1": 0.7609195402298851,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9304932735426009,
+     "recall": 0.83,
+     "f1": 0.8773784355179705,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9797297297297297,
+     "recall": 0.87,
+     "f1": 0.9216101694915254,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.8223844282238443,
+     "recall": 0.676,
+     "f1": 0.7420417124039517,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     442,
+     9,
+     9,
+     3,
+     5,
+     5,
+     0,
+     27
+    ],
+    [
+     95,
+     365,
+     30,
+     2,
+     3,
+     0,
+     0,
+     5
+    ],
+    [
+     120,
+     15,
+     330,
+     2,
+     0,
+     5,
+     9,
+     19
+    ],
+    [
+     139,
+     6,
+     15,
+     281,
+     29,
+     20,
+     0,
+     10
+    ],
+    [
+     161,
+     1,
+     0,
+     5,
+     331,
+     1,
+     0,
+     1
+    ],
+    [
+     72,
+     2,
+     1,
+     8,
+     2,
+     415,
+     0,
+     0
+    ],
+    [
+     38,
+     1,
+     15,
+     0,
+     0,
+     0,
+     435,
+     11
+    ],
+    [
+     153,
+     2,
+     4,
+     3,
+     0,
+     0,
+     0,
+     338
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6688741721854304,
+   "macro_precision": 0.8355704697986577,
+   "macro_recall": 0.505049504950495,
+   "macro_f1": 0.4196078431372549,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.6711409395973155,
+     "recall": 0.9900990099009901,
+     "f1": 0.8,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 1.0,
+     "recall": 0.02,
+     "f1": 0.0392156862745098,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     100,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     49,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "Random forest (30x d8)": {
+  "size": "~10k nodes",
+  "deployable": true,
+  "fit_s": 0.41,
+  "synthetic_test": {
+   "accuracy": 0.976,
+   "macro_precision": 0.9762190603064551,
+   "macro_recall": 0.976,
+   "macro_f1": 0.9760508723890106,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.9161676646706587,
+     "recall": 0.918,
+     "f1": 0.9170829170829171,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9898373983739838,
+     "recall": 0.974,
+     "f1": 0.9818548387096774,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9959919839679359,
+     "recall": 0.994,
+     "f1": 0.994994994994995,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.997946611909651,
+     "recall": 0.972,
+     "f1": 0.9848024316109423,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.96875,
+     "recall": 0.992,
+     "f1": 0.9802371541501976,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.994,
+     "recall": 0.994,
+     "f1": 0.994,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 1.0,
+     "recall": 0.998,
+     "f1": 0.998998998998999,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9470588235294117,
+     "recall": 0.966,
+     "f1": 0.9564356435643564,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     459,
+     4,
+     1,
+     0,
+     8,
+     2,
+     0,
+     26
+    ],
+    [
+     13,
+     487,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     497,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     486,
+     8,
+     1,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     496,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     1,
+     0,
+     497,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     499,
+     0
+    ],
+    [
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     483
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.7925,
+   "macro_precision": 0.8796486674699608,
+   "macro_recall": 0.7925,
+   "macro_f1": 0.8136362816284634,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.4074074074074074,
+     "recall": 0.924,
+     "f1": 0.565483476132191,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9722222222222222,
+     "recall": 0.77,
+     "f1": 0.859375,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9652406417112299,
+     "recall": 0.722,
+     "f1": 0.8260869565217391,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9845679012345679,
+     "recall": 0.638,
+     "f1": 0.7742718446601942,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9093023255813953,
+     "recall": 0.782,
+     "f1": 0.8408602150537634,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9557522123893806,
+     "recall": 0.864,
+     "f1": 0.907563025210084,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9910112359550561,
+     "recall": 0.882,
+     "f1": 0.9333333333333333,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.851685393258427,
+     "recall": 0.758,
+     "f1": 0.8021164021164021,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     462,
+     2,
+     2,
+     1,
+     5,
+     2,
+     0,
+     26
+    ],
+    [
+     109,
+     385,
+     1,
+     1,
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     114,
+     3,
+     361,
+     0,
+     0,
+     0,
+     4,
+     18
+    ],
+    [
+     111,
+     3,
+     2,
+     319,
+     32,
+     18,
+     0,
+     15
+    ],
+    [
+     107,
+     0,
+     0,
+     2,
+     391,
+     0,
+     0,
+     0
+    ],
+    [
+     66,
+     0,
+     0,
+     1,
+     1,
+     432,
+     0,
+     0
+    ],
+    [
+     47,
+     1,
+     7,
+     0,
+     0,
+     0,
+     441,
+     4
+    ],
+    [
+     118,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     379
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6688741721854304,
+   "macro_precision": 0.3344370860927152,
+   "macro_recall": 0.5,
+   "macro_f1": 0.4007936507936508,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.6688741721854304,
+     "recall": 1.0,
+     "f1": 0.8015873015873016,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     101,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     50,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "k-NN (k=7)": {
+  "size": "stores all training data",
+  "deployable": false,
+  "fit_s": 0.01,
+  "synthetic_test": {
+   "accuracy": 0.9805,
+   "macro_precision": 0.9804959863147735,
+   "macro_recall": 0.9804999999999999,
+   "macro_f1": 0.9803508721457945,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.9596602972399151,
+     "recall": 0.904,
+     "f1": 0.9309989701338826,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9920159680638723,
+     "recall": 0.994,
+     "f1": 0.993006993006993,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9822834645669292,
+     "recall": 0.998,
+     "f1": 0.9900793650793651,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9900199600798403,
+     "recall": 0.992,
+     "f1": 0.991008991008991,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9803149606299213,
+     "recall": 0.996,
+     "f1": 0.9880952380952381,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9979879275653923,
+     "recall": 0.992,
+     "f1": 0.9949849548645938,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9979959919839679,
+     "recall": 0.996,
+     "f1": 0.996996996996997,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9436893203883495,
+     "recall": 0.972,
+     "f1": 0.9576354679802955,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     452,
+     4,
+     5,
+     3,
+     7,
+     1,
+     0,
+     28
+    ],
+    [
+     3,
+     497,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     499,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     496,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     498,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     0,
+     496,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     498,
+     1
+    ],
+    [
+     11,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     486
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.84,
+   "macro_precision": 0.8914174250689699,
+   "macro_recall": 0.8400000000000001,
+   "macro_f1": 0.8540965772547009,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.48183760683760685,
+     "recall": 0.902,
+     "f1": 0.628133704735376,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9605263157894737,
+     "recall": 0.876,
+     "f1": 0.9163179916317992,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9586206896551724,
+     "recall": 0.834,
+     "f1": 0.8919786096256684,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9505882352941176,
+     "recall": 0.808,
+     "f1": 0.8735135135135135,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9290617848970252,
+     "recall": 0.812,
+     "f1": 0.8665955176093917,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9797752808988764,
+     "recall": 0.872,
+     "f1": 0.9227513227513228,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9975961538461539,
+     "recall": 0.83,
+     "f1": 0.9061135371179039,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.8733333333333333,
+     "recall": 0.786,
+     "f1": 0.8273684210526315,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     451,
+     5,
+     4,
+     0,
+     8,
+     3,
+     0,
+     29
+    ],
+    [
+     55,
+     438,
+     0,
+     2,
+     3,
+     0,
+     0,
+     2
+    ],
+    [
+     68,
+     6,
+     417,
+     0,
+     1,
+     0,
+     1,
+     7
+    ],
+    [
+     57,
+     4,
+     4,
+     404,
+     19,
+     6,
+     0,
+     6
+    ],
+    [
+     81,
+     0,
+     1,
+     11,
+     406,
+     0,
+     0,
+     1
+    ],
+    [
+     55,
+     0,
+     0,
+     8,
+     0,
+     436,
+     0,
+     1
+    ],
+    [
+     65,
+     2,
+     7,
+     0,
+     0,
+     0,
+     415,
+     11
+    ],
+    [
+     104,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     393
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6688741721854304,
+   "macro_precision": 0.3344370860927152,
+   "macro_recall": 0.5,
+   "macro_f1": 0.4007936507936508,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.6688741721854304,
+     "recall": 1.0,
+     "f1": 0.8015873015873016,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     101,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     50,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "RBF SVM": {
+  "size": "stores support vectors",
+  "deployable": false,
+  "fit_s": 0.63,
+  "synthetic_test": {
+   "accuracy": 0.98525,
+   "macro_precision": 0.9853017526085149,
+   "macro_recall": 0.98525,
+   "macro_f1": 0.9852680777536793,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.944,
+     "recall": 0.944,
+     "f1": 0.944,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9919354838709677,
+     "recall": 0.984,
+     "f1": 0.9879518072289156,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.998,
+     "recall": 0.998,
+     "f1": 0.998,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9960079840319361,
+     "recall": 0.998,
+     "f1": 0.997002997002997,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9900199600798403,
+     "recall": 0.992,
+     "f1": 0.991008991008991,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 1.0,
+     "recall": 0.994,
+     "f1": 0.9969909729187563,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 1.0,
+     "recall": 0.998,
+     "f1": 0.998998998998999,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9624505928853755,
+     "recall": 0.974,
+     "f1": 0.9681908548707754,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     472,
+     4,
+     1,
+     0,
+     4,
+     0,
+     0,
+     19
+    ],
+    [
+     8,
+     492,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     499,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     499,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     496,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     1,
+     0,
+     497,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     499,
+     0
+    ],
+    [
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     487
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.83075,
+   "macro_precision": 0.9014295808599553,
+   "macro_recall": 0.83075,
+   "macro_f1": 0.8493459895046597,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.4484732824427481,
+     "recall": 0.94,
+     "f1": 0.6072351421188631,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9788235294117648,
+     "recall": 0.832,
+     "f1": 0.8994594594594595,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9781553398058253,
+     "recall": 0.806,
+     "f1": 0.8837719298245614,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9614457831325302,
+     "recall": 0.798,
+     "f1": 0.8721311475409836,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9545454545454546,
+     "recall": 0.756,
+     "f1": 0.84375,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9844789356984479,
+     "recall": 0.888,
+     "f1": 0.9337539432176656,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9953488372093023,
+     "recall": 0.856,
+     "f1": 0.9204301075268817,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9101654846335697,
+     "recall": 0.77,
+     "f1": 0.8342361863488624,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     470,
+     3,
+     3,
+     2,
+     3,
+     0,
+     0,
+     19
+    ],
+    [
+     80,
+     416,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     88,
+     2,
+     403,
+     0,
+     0,
+     0,
+     2,
+     5
+    ],
+    [
+     74,
+     1,
+     3,
+     399,
+     13,
+     6,
+     0,
+     4
+    ],
+    [
+     112,
+     0,
+     0,
+     9,
+     378,
+     1,
+     0,
+     0
+    ],
+    [
+     51,
+     0,
+     0,
+     4,
+     1,
+     444,
+     0,
+     0
+    ],
+    [
+     60,
+     1,
+     3,
+     0,
+     0,
+     0,
+     428,
+     8
+    ],
+    [
+     113,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     385
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6688741721854304,
+   "macro_precision": 0.3344370860927152,
+   "macro_recall": 0.5,
+   "macro_f1": 0.4007936507936508,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.6688741721854304,
+     "recall": 1.0,
+     "f1": 0.8015873015873016,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     101,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     50,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "MLP 16-24-8 (deployed)": {
+  "size": "608 weights, 2.4 KB",
+  "deployable": true,
+  "fit_s": 3.24,
+  "synthetic_test": {
+   "accuracy": 0.986,
+   "macro_precision": 0.986102030575488,
+   "macro_recall": 0.986,
+   "macro_f1": 0.9860386522950695,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.9428007889546351,
+     "recall": 0.956,
+     "f1": 0.9493545183714002,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.997979797979798,
+     "recall": 0.988,
+     "f1": 0.992964824120603,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9959919839679359,
+     "recall": 0.994,
+     "f1": 0.994994994994995,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9920477137176938,
+     "recall": 0.998,
+     "f1": 0.9950149551345963,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9939879759519038,
+     "recall": 0.992,
+     "f1": 0.992992992992993,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 1.0,
+     "recall": 0.992,
+     "f1": 0.9959839357429718,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9960079840319361,
+     "recall": 0.998,
+     "f1": 0.997002997002997,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.97,
+     "recall": 0.97,
+     "f1": 0.97,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     478,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     15
+    ],
+    [
+     6,
+     494,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     497,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     499,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     496,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     2,
+     0,
+     496,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     499,
+     0
+    ],
+    [
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     485
+    ]
+   ]
+  },
+  "stress_test": {
+   "accuracy": 0.82875,
+   "macro_precision": 0.9018234259867945,
+   "macro_recall": 0.8287500000000001,
+   "macro_f1": 0.8477261489018486,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.44402634054562556,
+     "recall": 0.944,
+     "f1": 0.6039667306461932,
+     "support": 500
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.9830508474576272,
+     "recall": 0.812,
+     "f1": 0.8893756845564075,
+     "support": 500
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.9761336515513126,
+     "recall": 0.818,
+     "f1": 0.8900979325353645,
+     "support": 500
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.9695550351288056,
+     "recall": 0.828,
+     "f1": 0.8932038834951457,
+     "support": 500
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.9428571428571428,
+     "recall": 0.726,
+     "f1": 0.8203389830508474,
+     "support": 500
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.9844444444444445,
+     "recall": 0.886,
+     "f1": 0.9326315789473684,
+     "support": 500
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.9954022988505747,
+     "recall": 0.866,
+     "f1": 0.9262032085561497,
+     "support": 500
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.9191176470588235,
+     "recall": 0.75,
+     "f1": 0.8259911894273128,
+     "support": 500
+    }
+   },
+   "confusion": [
+    [
+     472,
+     2,
+     2,
+     0,
+     4,
+     1,
+     0,
+     19
+    ],
+    [
+     89,
+     406,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     85,
+     1,
+     409,
+     0,
+     0,
+     0,
+     2,
+     3
+    ],
+    [
+     52,
+     2,
+     5,
+     414,
+     17,
+     6,
+     0,
+     4
+    ],
+    [
+     132,
+     0,
+     0,
+     5,
+     363,
+     0,
+     0,
+     0
+    ],
+    [
+     50,
+     0,
+     0,
+     5,
+     1,
+     443,
+     0,
+     1
+    ],
+    [
+     59,
+     1,
+     1,
+     0,
+     0,
+     0,
+     433,
+     6
+    ],
+    [
+     124,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     375
+    ]
+   ]
+  },
+  "real_holdout": {
+   "accuracy": 0.6688741721854304,
+   "macro_precision": 0.3344370860927152,
+   "macro_recall": 0.5,
+   "macro_f1": 0.4007936507936508,
+   "per_class": {
+    "NORMAL": {
+     "precision": 0.6688741721854304,
+     "recall": 1.0,
+     "f1": 0.8015873015873016,
+     "support": 101
+    },
+    "IMBALANCE / MISALIGNMENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "BEARING WEAR / GRINDING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "FRICTION / BRAKE DRAG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "ELECTRICAL OVERLOAD": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "OVERHEATING / COOLING": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "LOOSE PART / RATTLE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "EXTERNAL NOISE": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 50
+    }
+   },
+   "confusion": [
+    [
+     101,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     50,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "real_voting": {
+   "normal_seconds": 101,
+   "false_fault_seconds": 0,
+   "false_fault_seconds_per_hour": 0.0,
+   "detection_latency_s": [
+    null
+   ]
+  }
+ },
+ "_meta": {
+  "date": "2026-11-03 20:24:37.408136",
+  "chosen": "MLP 16-24-8 (deployed)",
+  "best_deployable_by_stress_f1": "MLP 16-24-8 (deployed)",
+  "int8_accuracy": 0.98575,
+  "float_accuracy": 0.986,
+  "exported_model": "trained 2026-11-03 on 16000 synthetic + 681 real samples, test macro-F1 98.6% (synthetic), 16-24-8 MLP",
+  "train": {
+   "synthetic": 12000,
+   "real": 530,
+   "real_sessions": [
+    "bench_idle_normal.csv#0",
+    "bench_idle_normal_s2.csv#1",
+    "bench_idle_normal_s2.csv#2",
+    "bench_idle_normal_s2.csv#3",
+    "bench_sound_only_external.csv#5",
+    "bench_sound_only_external.csv#6",
+    "bench_sound_only_external.csv#7"
+   ]
+  },
+  "test": {
+   "synthetic": 4000,
+   "stress": 4000,
+   "real": 151,
+   "real_sessions": [
+    "bench_idle_normal_s3.csv#4",
+    "bench_sound_only_external.csv#8",
+    "bench_taps_normal.csv#9"
+   ]
+  }
+ }
+}
